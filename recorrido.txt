@@ -1,0 +1,12 @@
+1. En la figura 1, k=53 da eta=3.468842 rad. Agente 5, aportes [  5  93 101 122 175 180 248 272 328 385].
+   C=0.619705, S=2.666001, consejo=1.342405, error=1.262790, rumbo=2.605195.
+   Siguiente posicion en radios: (4.709603, 4.502598).
+2. Paso 0: suma de 400 flechas (-8.430723,1.928815), Phi=0.02162138.
+2. Paso 1: suma de 400 flechas (-12.235113,4.416409), Phi=0.03251948.
+3. Figura 2: suma de la curva central tras descartar = 1227.433819.
+   Diez medias temporales: [0.409145 0.433114 0.402527 0.431629 0.387971 0.469766 0.455055 0.423718
+ 0.420842 0.431752]
+4. Figura 3: media=0.42655177, EE=0.00759027, media del cuadrado=0.19064850.
+   Varianza=0.00870209, chi=3.480836, coseno medio de pares=0.188620.
+5. Maximo en eta=3.468842; a ruido maximo, teoria=0.044311, dato=0.044333.
+6. Mismo inicio, 20000 sorteos: Psi=0.08775406, teoria de Phi^2=0.00418298, media=0.00420771, EE=0.00002420.
